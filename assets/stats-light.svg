@@ -1,0 +1,46 @@
+<svg width="840" height="206" viewBox="0 0 840 206" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub Activity and Language Breakdown">
+  <defs>
+    <clipPath id="lang-clip-light">
+      <rect x="492" y="66" width="316" height="8" rx="4" />
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="839" height="205" rx="14" fill="#ffffff" stroke="#d0d7de" />
+
+  <!-- Vertical divider -->
+  <line x1="464" y1="24" x2="464" y2="182" stroke="#eaeef2" stroke-width="1" />
+
+  <!-- Left panel: Key metrics -->
+  <text x="32" y="38" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#656d76">ACTIVITY · LAST 12 MONTHS</text>
+
+  <text x="32" y="76" class="sans" font-size="26" font-weight="700" letter-spacing="-0.5" fill="#1f2328">184</text>
+  <text x="32" y="94" class="sans" font-size="11.5" fill="#656d76">Contributions</text>
+
+  <text x="150" y="76" class="sans" font-size="26" font-weight="700" letter-spacing="-0.5" fill="#1f2328">1d</text>
+  <text x="150" y="94" class="sans" font-size="11.5" fill="#656d76">Streak</text>
+
+  <text x="246" y="76" class="sans" font-size="26" font-weight="700" letter-spacing="-0.5" fill="#1f2328">7</text>
+  <text x="246" y="94" class="sans" font-size="11.5" fill="#656d76">Public Repos</text>
+
+  <text x="352" y="76" class="sans" font-size="26" font-weight="700" letter-spacing="-0.5" fill="#1f2328">0</text>
+  <text x="352" y="94" class="sans" font-size="11.5" fill="#656d76">Stars</text>
+
+  <!-- 24-week cadence spark-bar -->
+  <text x="32" y="120" class="mono" font-size="10" fill="#8c959f">24-WEEK CADENCE</text>
+  <rect x="32" y="130" width="11" height="46" rx="3" fill="#0969da" opacity="1.00" /><rect x="49" y="164" width="11" height="12" rx="3" fill="#0969da" opacity="0.59" /><rect x="66" y="153" width="11" height="23" rx="3" fill="#0969da" opacity="0.73" /><rect x="83" y="136" width="11" height="40" rx="3" fill="#0969da" opacity="0.93" /><rect x="100" y="153" width="11" height="23" rx="3" fill="#0969da" opacity="0.73" /><rect x="117" y="164" width="11" height="12" rx="3" fill="#0969da" opacity="0.59" /><rect x="134" y="130" width="11" height="46" rx="3" fill="#0969da" opacity="1.00" /><rect x="151" y="153" width="11" height="23" rx="3" fill="#0969da" opacity="0.73" /><rect x="168" y="153" width="11" height="23" rx="3" fill="#0969da" opacity="0.73" /><rect x="185" y="136" width="11" height="40" rx="3" fill="#0969da" opacity="0.93" /><rect x="202" y="130" width="11" height="46" rx="3" fill="#0969da" opacity="1.00" /><rect x="219" y="153" width="11" height="23" rx="3" fill="#0969da" opacity="0.73" /><rect x="236" y="153" width="11" height="23" rx="3" fill="#0969da" opacity="0.73" /><rect x="253" y="147" width="11" height="29" rx="3" fill="#0969da" opacity="0.79" /><rect x="270" y="153" width="11" height="23" rx="3" fill="#0969da" opacity="0.73" /><rect x="287" y="136" width="11" height="40" rx="3" fill="#0969da" opacity="0.93" /><rect x="304" y="130" width="11" height="46" rx="3" fill="#0969da" opacity="1.00" /><rect x="321" y="153" width="11" height="23" rx="3" fill="#0969da" opacity="0.73" /><rect x="338" y="153" width="11" height="23" rx="3" fill="#0969da" opacity="0.73" /><rect x="355" y="136" width="11" height="40" rx="3" fill="#0969da" opacity="0.93" /><rect x="372" y="130" width="11" height="46" rx="3" fill="#0969da" opacity="1.00" /><rect x="389" y="164" width="11" height="12" rx="3" fill="#0969da" opacity="0.59" /><rect x="406" y="130" width="11" height="46" rx="3" fill="#0969da" opacity="1.00" /><rect x="423" y="147" width="11" height="29" rx="3" fill="#0969da" opacity="0.79" />
+
+  <!-- Right panel: Language footprint -->
+  <text x="492" y="38" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#656d76">LANGUAGE MIX</text>
+  <rect x="492" y="66" width="316" height="8" rx="4" fill="#eaeef2" />
+  <g clip-path="url(#lang-clip-light)">
+    <rect x="492" y="66" width="205" height="8" fill="#3572A5" /><rect x="697" y="66" width="49" height="8" fill="#f1e05a" /><rect x="746" y="66" width="43" height="8" fill="#e34c26" /><rect x="789" y="66" width="19" height="8" fill="#563d7c" />
+  </g>
+
+  <circle cx="497" cy="94" r="4" fill="#3572A5" /><text x="507" y="98" class="sans" font-size="12" font-weight="500" fill="#1f2328">Python</text><text x="640" y="98" text-anchor="end" class="mono" font-size="11.5" fill="#656d76">64.9%</text><circle cx="659" cy="94" r="4" fill="#f1e05a" /><text x="669" y="98" class="sans" font-size="12" font-weight="500" fill="#1f2328">JavaScript</text><text x="802" y="98" text-anchor="end" class="mono" font-size="11.5" fill="#656d76">15.6%</text><circle cx="497" cy="120" r="4" fill="#e34c26" /><text x="507" y="124" class="sans" font-size="12" font-weight="500" fill="#1f2328">HTML</text><text x="640" y="124" text-anchor="end" class="mono" font-size="11.5" fill="#656d76">13.6%</text><circle cx="659" cy="120" r="4" fill="#563d7c" /><text x="669" y="124" class="sans" font-size="12" font-weight="500" fill="#1f2328">CSS</text><text x="802" y="124" text-anchor="end" class="mono" font-size="11.5" fill="#656d76">5.8%</text>
+
+  <text x="808" y="182" text-anchor="end" class="mono" font-size="10" fill="#8c959f">updated Dec 14, 2026 UTC</text>
+</svg>
