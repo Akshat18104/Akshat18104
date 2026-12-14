@@ -32,38 +32,38 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Akshat18104/Phishing-and-Smishing-Cybersecurity-Threat-Detection"><strong>Phishing-and-Smishing-Cybersecurity-Threat-Detection</strong></a><br />
-      <sub>AI-powered threat detection with NLP phishing classification and OSINT scraping</sub><br />
-      <sub><code>Python</code></sub>
+      <a href="https://github.com/Akshat18104/Password-Strength-Analyserr"><strong>Password-Strength-Analyserr</strong></a><br />
+      <sub>A C-based DAA password strength analyzer with an interactive web frontend. Evaluates password...</sub><br />
+      <sub><code>HTML</code></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Akshat18104/web-traffic-anomaly-detector"><strong>web-traffic-anomaly-detector</strong></a><br />
-      <sub>ML-based REST API detecting malicious web traffic using Isolation Forest</sub><br />
+      <a href="https://github.com/Akshat18104/fuzzy-ats-optimizer"><strong>fuzzy-ats-optimizer</strong></a><br />
+      <sub>Explainable ATS resume optimizer combining automated PDF/DOCX layout diagnostics, NLP skill &amp;...</sub><br />
       <sub><code>Python</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Akshat18104/fuzzy-ats-optimizer"><strong>fuzzy-ats-optimizer</strong></a><br />
-      <sub>Explainable resume optimizer powered by NLP and fuzzy inference</sub><br />
+      <a href="https://github.com/Akshat18104/Phishing-and-Smishing-Cybersecurity-Threat-Detection"><strong>Phishing-and-Smishing-Cybersecurity-Threat-Detection</strong></a><br />
+      <sub>An AI-powered threat detection platform combining NLP phishing classification, automated OSIN...</sub><br />
       <sub><code>Python</code></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Akshat18104/tower-of-hanoi-ai-planner"><strong>tower-of-hanoi-ai-planner</strong></a><br />
-      <sub>Real-time Tower of Hanoi solver and visualizer using BFS and goal-stack planning</sub><br />
-      <sub><code>JavaScript</code></sub>
+      <sub>An AI planner and real-time visualizer for the Tower of Hanoi using BFS State-Space Search an...</sub><br />
+      <sub><code>HTML</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Akshat18104/Fake_news_detector"><strong>Fake_news_detector</strong></a><br />
-      <sub>Fake news classification pipeline built with machine learning</sub><br />
-      <sub><code>Python</code></sub>
+      <a href="https://github.com/Akshat18104/Blood-Bank-management-system"><strong>Blood-Bank-management-system</strong></a><br />
+      <sub>localized web application designed to digitize manual blood bank records exclusively within a...</sub><br />
+      <sub><code>HTML</code></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Akshat18104/Blood-Bank-management-system"><strong>Blood-Bank-management-system</strong></a><br />
-      <sub>Web application to digitize blood bank inventory and donor records</sub><br />
-      <sub><code>HTML</code></sub>
+      <a href="https://github.com/Akshat18104/web-traffic-anomaly-detector"><strong>web-traffic-anomaly-detector</strong></a><br />
+      <sub>A machine learning-powered REST API that parses server logs and detects malicious web traffic...</sub><br />
+      <sub><code>Python</code></sub>
     </td>
   </tr>
 </table>
