@@ -1,27 +1,25 @@
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img alt="Akshat Singh — AI · Machine Learning · Cybersecurity" src="./assets/header-dark.svg" width="100%" />
-</picture>
-
-<br /><br />
-
-<a href="https://www.linkedin.com/in/akshatsingh18104/">LinkedIn</a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="mailto:akshatsingh3040@gmail.com">Email</a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="https://github.com/Akshat18104?tab=repositories">Repositories</a>
-
-<br /><br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
-  <img alt="GitHub Activity and Language Breakdown" src="./assets/stats-dark.svg" width="100%" />
-</picture>
-
+  <p>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+      <img alt="Akshat Singh — AI · Machine Learning · Cybersecurity" src="./assets/header-dark.svg" width="100%" />
+    </picture>
+  </p>
+  <p>
+    <a href="https://www.linkedin.com/in/akshatsingh18104/">LinkedIn</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="mailto:akshatsingh3040@gmail.com">Email</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://github.com/Akshat18104?tab=repositories">Repositories</a>
+  </p>
+  <p>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+      <img alt="GitHub Activity and Language Breakdown" src="./assets/stats-dark.svg" width="100%" />
+    </picture>
+  </p>
 </div>
 
 <br />
